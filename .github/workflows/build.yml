@@ -19,7 +19,7 @@ jobs:
           java-version: '25'
 
       - name: Extract source
-        run: unzip Realm-Gym-26.2-Source-WIP-r3.zip
+        run: unzip Realm-Gym-26.2-Source-WIP-r4.zip
 
       - name: Compile Realm Gym
         working-directory: realm-gym-fabric-26.2-dev
