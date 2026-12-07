@@ -19,8 +19,8 @@ jobs:
           java-version: '25'
 
       - name: Extract source
-        run: unzip Realm-Gym-26.2-Source-WIP.zip
-
+        run: unzip Realm-Gym-26.2-Source-WIP-r2.zip
+        
       - name: Compile Realm Gym
         working-directory: realm-gym-fabric-26.2-dev
         run: bash gradlew build --stacktrace
